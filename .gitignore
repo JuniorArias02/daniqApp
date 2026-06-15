@@ -1,0 +1,31 @@
+# Archivos de Gradle y Build
+.gradle/
+build/
+/*/build/
+
+# Archivos de Configuración Local (Contiene rutas de SDK que cambian por PC)
+local.properties
+
+# Archivos de Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Secretos y Claves (¡Importante no subirlos!)
+*.keystore
+*.jks
+google-services.json
+
+# Archivos de Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Capturas y Logs
+captures/
+*.log
+
+# Otros Editores
+.vscode/
+.gemini/
